@@ -15,7 +15,7 @@
     "@react-native-firebase/app": "^26.3.2",
     "@react-native-firebase/crashlytics": "^26.3.2",
     "@react-native-firebase/perf": "^26.3.2",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "expo": "~57.0.18",
     "expo-background-fetch": "~57.0.14",
     "expo-build-properties": "~57.0.15",
